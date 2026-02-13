@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            max-width: 400px;
+        }
+
+        h1 {
+            color: #ff4b5c;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background: #ff4b5c;
+            color: white;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #ff1e3c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>Happy Valentine's Day!</h1>
+        <p>To my beautiful girlfriend,<br>
+        You make my world brighter every day.<br>
+        I love you so much! 💕</p>
+
+        <button onclick="alert('Haii babyy, I just want to say Happy Valentines Dayyy, hindi man tayo po makaalis sa araw na yun but siguro next week poo kung free tayooo;>>>>> I love youuu so muchhh, thank youu for still choosing me again and again in this 1,123 dayss, Im very gratefulll and happy na pumasok ikaw sa life kooo and ayun lang pooo, I love youuu againn hanggang sa mawalan aku ng hiningaa;>>>>>')">
+            Click Me 💌
+        </button>
+    </div>
+
+</body>
+</html>
